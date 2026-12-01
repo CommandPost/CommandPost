@@ -1,8 +1,5 @@
 # CommandPost
 
-[![Latest-Release](https://img.shields.io/github/v/release/CommandPost/CommandPost?include_prereleases)](https://github.com/CommandPost/CommandPost/releases) [![Platform](https://img.shields.io/badge/platform-MacOS-lightgrey.svg)](https://commandpost.io/#system-requirements) [![Website](https://img.shields.io/website?down_message=offline&up_message=online&url=https%3A%2F%2Fcommandpost.io)](https://commandpost.io/)
-> Workflow Enhancements for Creatives
-
 ## Introduction:
 
 This repository contains the legacy **CommandPost v2** Lua code-base, and the **CommandPost v3** Helper application releases.
