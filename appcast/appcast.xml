@@ -6,12 +6,12 @@
 		<description>Most recent changes with links to updates.</description>
 		<language>en</language>
 		<item>
-			<title>Version 2.1.0</title>
+			<title>Version 3.0.0</title>
 			<sparkle:releaseNotesLink>https://commandpost.github.io/CommandPost/releasenotes.html</sparkle:releaseNotesLink>
 			<pubDate>Tue, 11 Aug 2026 15:52:23 +1000</pubDate>
-			<enclosure url="https://github.com/CommandPost/CommandPost/releases/download/2.1.0/CommandPost_2.1.0.dmg"
-				sparkle:version="8161"
-                sparkle:shortVersionString="2.1.0"
+			<enclosure url="https://github.com/CommandPost/CommandPost/releases/download/3.0.0/CommandPost_3.0.0.dmg"
+				sparkle:version="9999"
+                sparkle:shortVersionString="3.0.0"
 				sparkle:dsaSignature="MC0CFQC5nuo6Gsm87d0LSrHekLjT9H/p/QIUIu/yf/gxSRPSSYLPhTu0tmGEgR8="
 				sparkle:edSignature="93jUcw/GblWpQMs4ay/Ho0zt/OMK2h0k5731u+tn7TCLUqzVx0w9WIyiywnenhF8QlMFMCWjPRd0PYPEzPu4Cg==" length="66843888"
 				type="application/octet-stream"
